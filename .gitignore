@@ -1,0 +1,8 @@
+*.o
+safebox
+vault/
+demo.txt
+exported_*.txt
+*.dat
+.vscode/
+.DS_Store
